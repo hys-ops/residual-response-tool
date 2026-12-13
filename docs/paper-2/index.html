@@ -21,9 +21,17 @@
 <script defer src="https://ai-proof-research.noblemink64.chatgpt.site/paper-catalog.js"></script>
 <script defer src="https://ai-proof-research.noblemink64.chatgpt.site/paper-cards.js"></script>
 <style>.linked-research-cards{margin:1.6rem auto;max-width:46rem}.linked-research-cards>h2{margin:0 0 .55rem}.linked-research-cards>.paper-card-host{margin-top:.55rem}</style>
+<style id="research-context-style">
+.research-trail{display:flex;align-items:baseline;flex-wrap:wrap;gap:.18rem .46rem;margin:0 0 .65rem;padding:0;font:500 .83rem/1.65 system-ui,sans-serif;letter-spacing:normal;text-align:left;text-transform:none;color:inherit}
+.research-trail a{display:inline;color:inherit;text-decoration:underline;text-underline-offset:.17em;background:transparent;border:0;padding:0;font:inherit}
+.research-trail .trail-divider{opacity:.62}.research-trail [aria-current=page]{font-weight:650}
+.paper-result-line{max-inline-size:66ch;margin:.6rem 0 1.05rem;font:500 clamp(1rem,2.8vw,1.19rem)/1.55 system-ui,sans-serif;text-wrap:pretty}
+</style>
 </head><body><main class="wrap"><header>
 <p class="eyebrow">Free binary decision diagrams · Paper 2 · Working manuscript</p>
+<nav class="research-trail" aria-label="Research path"><a href="https://ai-proof-research.noblemink64.chatgpt.site/#index">Research index</a><span class="trail-divider" aria-hidden="true">/</span><a href="https://ai-proof-research.noblemink64.chatgpt.site/#discrete">Discrete mathematics &amp; algorithms</a><span class="trail-divider" aria-hidden="true">/</span><span aria-current="page">Exact depth</span></nav>
 <h1>An exact recurrence for the optimal query depth of FBDD templates</h1>
+<p class="paper-result-line">For configured FBDDs whose equivalence factors through parity signals, a recurrence over supported hyperplanes gives the exact worst-case query depth.</p>
 <section class="paper-opening-equation" aria-label="The exact optimal-depth recurrence">
 <strong class="opening-kicker">The exact optimal-depth recurrence</strong>
 <div class="eq-cell eq-emphasis"><div class="opening-formula">D(z+W) = min<sub>H</sub> {m(W)−m(H)<br>+ max[D(z+H), D(z+w+H)]}</div></div>
