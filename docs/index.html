@@ -10,11 +10,21 @@
 *{box-sizing:border-box}body{margin:0;font:1rem/1.64 system-ui,sans-serif;color:var(--ink);background:var(--bg)}main{max-width:60rem;margin:auto;padding:clamp(1.25rem,5vw,4rem)}h1,h2,p{margin:0}h1{font:700 clamp(2rem,5.6vw,3.6rem)/1.08 Georgia,serif;letter-spacing:-.038em;max-width:23ch;margin:.6rem 0 1rem}h2{font-size:1.3rem;margin:0 0 .6rem}p+p{margin-top:.7rem}a{color:var(--link);text-underline-offset:.18em}.label{font-size:.82rem;color:var(--muted);font-weight:750;letter-spacing:.09em;text-transform:uppercase}header{padding-bottom:1.5rem;border-bottom:1px solid var(--line)}.lead{max-width:65ch;color:var(--muted)}section{margin:1.8rem 0}.downloads{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.25rem}.downloads a{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .72rem;border:1px solid #3b7566;border-radius:.35rem;font-weight:680;text-decoration:none}.downloads a:first-child{color:white;background:var(--dark)}.downloads a:hover,.downloads a:focus-visible{text-decoration:underline}.theorem{border:1px solid var(--line);border-left:4px solid var(--dark);padding:1rem 1.15rem;background:var(--white)}.math{display:block;padding:.65rem 0;font:1.13rem/1.3 Georgia,serif;overflow-x:auto}.scope{color:var(--muted)}ol,ul{padding-left:1.25rem;margin:.5rem 0}li+li{margin-top:.45rem}code{overflow-wrap:anywhere}footer{padding-top:1rem;border-top:1px solid var(--line);color:var(--muted)}
 .proof-relations{background:#fff;border:1px solid #c6d5d9;border-radius:.55rem;padding:clamp(.8rem,3vw,1.3rem);margin:1.2rem 0 2rem}.proof-relations figcaption{font-size:1.13rem;font-weight:750}.proof-tracks{display:grid;gap:.9rem;margin-top:1.1rem}.proof-track>h3{font-size:.94rem;margin:0 0 .35rem}.proof-sequence{display:flex;align-items:stretch;flex-wrap:nowrap;gap:.32rem;margin:0;padding:0}.proof-node{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;flex:1 1 0;background:#f0f6f7;border:1px solid #abc7ca;border-radius:.35rem;padding:.6rem .4rem;line-height:1.25;font-size:.9rem;overflow-wrap:break-word}.proof-edge{display:grid;place-content:center;text-align:center;color:#33566b;font-size:.68rem;min-width:3.3rem;line-height:1.14}.proof-edge b{display:block;font:700 1.35rem/1 system-ui}.proof-edge .v{display:none}.proof-track .method{border-style:dashed}.proof-track .other{background:#f7f5ee}.scope-compare{background:white;padding:1rem;border-left:4px solid #1d5263}.scope-compare dt{font-weight:750}.scope-compare dd{margin:0 0 .5rem}.proof-download{display:inline-block;background:#eef6f5;border:1px solid #95b4b4;padding:.55rem .75rem;border-radius:.35rem;font-weight:680}@media(max-width:620px){.proof-sequence{flex-direction:column}.proof-edge{min-width:0;min-height:.9rem}.proof-edge b{font-size:1.15rem}.proof-edge .h{display:none}.proof-edge .v{display:block}.proof-node{text-align:left;justify-content:flex-start;padding:.55rem .65rem}.proof-tracks{gap:1.15rem}}</style>
 <style id="opening-equation-style">
-.paper-opening-equation{box-sizing:border-box;display:block;max-inline-size:48rem;margin:1.05rem 0 1.25rem;padding:.75rem clamp(.75rem,2vw,1.05rem);border:1px solid #d3cdbf;border-inline-start:3px solid #46584a;border-radius:0;background:#f7f5ef;color:#252722;text-align:start}
-.paper-opening-equation .opening-kicker{display:block;font:650 .8rem/1.35 system-ui,sans-serif;letter-spacing:.025em;margin:0 0 .38rem;color:#3d4e40}
-.paper-opening-equation .opening-formula{display:block;font:400 clamp(1.13rem,2.7vw,1.52rem)/1.42 'Cambria Math','STIX Two Math',Georgia,serif;overflow-wrap:anywhere;margin:0}
-.paper-opening-equation .opening-caption{font:400 .93rem/1.5 system-ui,sans-serif;margin:.44rem 0 0;max-inline-size:68ch;color:#45463e}
+.paper-opening-equation{box-sizing:border-box;display:block;max-inline-size:48rem;margin:1.05rem 0 1.25rem;padding:.82rem clamp(.72rem,2vw,1.08rem);border:1px solid #d3cdbf;border-inline-start:3px solid #46584a;border-radius:0;background:#f6f4ed;color:#252722;text-align:start}
+.paper-opening-equation .opening-kicker{display:block;font:650 .88rem/1.35 system-ui,sans-serif;margin:0 0 .68rem;color:#36483b}
+.paper-opening-equation .opening-caption{font:400 .93rem/1.5 system-ui,sans-serif;margin:.62rem 0 0;max-inline-size:68ch;color:#45463e}
+.paper-opening-equation .eq-cell{min-inline-size:0;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;border:1px solid #b7bbae;background:#fdfcf8;padding:.62rem .32rem;text-align:center;color:#242823}
+.paper-opening-equation .eq-name{display:block;color:#3e5142;font:650 clamp(.69rem,2.7vw,.93rem)/1.22 system-ui,sans-serif;margin:0 .24rem .55rem;padding-bottom:.4rem;border-bottom:1px solid #d4d6cc}
+.paper-opening-equation .opening-formula{display:block;font:400 clamp(1.03rem,4.1vw,1.54rem)/1.43 'Cambria Math','STIX Two Math',Georgia,serif;overflow-wrap:anywhere;margin:0}
+.paper-opening-equation .eq-symbol{align-self:center;justify-self:center;margin:0;color:#3e5142;font:400 clamp(1.16rem,5vw,1.8rem)/1 'Cambria Math',Georgia,serif}
+.paper-opening-equation .eq-row{display:grid;grid-template-columns:minmax(0,1fr) clamp(1.25rem,7vw,2.5rem) minmax(0,1fr);align-items:stretch}
+.paper-opening-equation .eq-center{display:grid;gap:.72rem}
+.paper-opening-equation .eq-emphasis{border-color:#748477;background:#e8ede5}
+.paper-opening-equation .eq-conclusion{width:min(100%,34rem);margin-inline:auto}
+.paper-opening-equation .eq-line{display:block}
+.paper-opening-equation .eq-small{font-size:.81em;color:#4f594e}
 .paper-opening-equation sub,.paper-opening-equation sup{line-height:0}
+@media(max-width:365px){.paper-opening-equation .opening-formula{font-size:1rem}.paper-opening-equation .eq-name{font-size:.69rem}}
 </style>
 </head>
 <body><main>
@@ -23,7 +33,7 @@
 <h1>A deterministic subexponential-time equivalence test for free binary decision diagrams</h1>
 <section class="paper-opening-equation" aria-label="Deterministic equivalence in subexponential time">
 <strong class="opening-kicker">Deterministic equivalence in subexponential time</strong>
-<div class="opening-formula">poly(N) · min{2<sup>n</sup>, 2<sup>O(N<sup>2/3</sup> log(N+2))</sup>}</div>
+<div class="eq-cell eq-emphasis"><div class="opening-formula">poly(N) · min{2<sup>n</sup>, 2<sup>O(N<sup>2/3</sup> log(N+2))</sup>}</div></div>
 <p class="opening-caption">This is an upper bound for two explicitly supplied FBDDs with N total nodes and n distinct tested variables, not a lower bound for arbitrary algorithms.</p>
 </section>
 
