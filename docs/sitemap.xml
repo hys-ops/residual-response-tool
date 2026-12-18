@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/</loc>
+  </url>
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/hwb/</loc>
+  </url>
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/paper-2/</loc>
+  </url>
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/path/cartesian-benchmark.html</loc>
+  </url>
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/path/common-local-tests.html</loc>
+  </url>
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/path/enumeration-limit.html</loc>
+  </url>
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/path/first-deterministic-bound.html</loc>
+  </url>
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/path/matching-output-exponent.html</loc>
+  </url>
+  <url>
+    <loc>https://hys-ops.github.io/residual-response-tool/path/shape-costs.html</loc>
+  </url>
+</urlset>
